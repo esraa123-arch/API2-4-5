@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Ecommerce.Domin/Ecommerce.Domin.csproj" />
+  <Project Path="Ecommerce.Infrastructure/Ecommerce.Infrastructure.csproj" />
+  <Project Path="Ecommrce.App/Ecommrce.App.csproj" />
+  <Project Path="WebApplicationApi1/WebApplicationApi1.csproj" />
+</Solution>
